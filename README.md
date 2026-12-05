@@ -38,3 +38,16 @@ manajemen_data_mahasiswa/
 
 ## Pengembangan
 Lihat `GITHUB_WORKFLOW.md` untuk contoh Issue, Label, Commit, dan Push GitHub.
+
+## Pengembangan Proyek
+
+CampusHub dikembangkan untuk membantu pengelolaan
+data mahasiswa secara sederhana.
+
+### Fitur Utama
+- Menampilkan data mahasiswa.
+- Menambahkan data mahasiswa.
+- Mengubah data mahasiswa.
+- Menghapus data mahasiswa.
+- Mencari data mahasiswa.
+- Menyimpan data menggunakan Local Storage.
