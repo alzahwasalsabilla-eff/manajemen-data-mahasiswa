@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Mahasiswa | CampusHub</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">C</span><div><b>CampusHub</b><small>Student Management</small></div></div>
+    <p class="nav-label">MENU UTAMA</p>
+    <a class="nav active" href="#"><span>▦</span> Dashboard</a>
+    <a class="nav" href="#data-section"><span>▤</span> Data Mahasiswa</a>
+    <div class="sidebar-bottom"><div class="avatar">A</div><div><b>Administrator</b><small>Admin Sistem</small></div></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar"><div><p class="eyebrow">HALO, ADMINISTRATOR</p><h1>Dashboard</h1></div><div class="top-right"><span class="status-dot"></span> Sistem aktif <div class="top-avatar">A</div></div></header>
+    <section class="welcome">
+      <div><span class="welcome-tag">PUSAT DATA AKADEMIK</span><h2>Kelola Data Mahasiswa<br>Lebih Mudah.</h2><p>Kelola informasi mahasiswa dalam satu tempat yang praktis dan terorganisir.</p></div>
+      <div class="welcome-art"><div class="art-circle">✦</div><div class="art-card">🎓<b>CampusHub</b><small>Academic data made simple</small></div></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><div class="stat-icon purple">♙</div><div><span>Total Mahasiswa</span><strong id="totalCount">0</strong><small>Data terdaftar</small></div></article>
+      <article class="stat-card"><div class="stat-icon blue">▤</div><div><span>Program Studi</span><strong id="prodiCount">0</strong><small>Program berbeda</small></div></article>
+      <article class="stat-card"><div class="stat-icon orange">◷</div><div><span>Angkatan Terbaru</span><strong id="latestYear">-</strong><small>Tahun masuk</small></div></article>
+    </section>
+
+    <section class="panel" id="data-section">
+      <div class="panel-heading"><div><p class="eyebrow">DATABASE AKADEMIK</p><h2>Data Mahasiswa</h2><p class="muted">Daftar mahasiswa yang tersimpan di sistem.</p></div><button class="primary-btn" id="addBtn">＋ Tambah Mahasiswa</button></div>
+      <div class="toolbar"><div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama, NPM, atau program studi..."></div><span class="result-label" id="resultLabel">0 data</span></div>
+      <div class="table-wrap"><table><thead><tr><th>MAHASISWA</th><th>NPM</th><th>PROGRAM STUDI</th><th>ANGKATAN</th><th>AKSI</th></tr></thead><tbody id="studentTable"></tbody></table></div>
+      <div class="empty" id="emptyState" hidden><div>▤</div><b>Data belum ditemukan</b><span>Coba ubah kata kunci atau tambahkan mahasiswa baru.</span></div>
+    </section>
+    <footer>© 2026 CampusHub · Sistem Manajemen Data Mahasiswa</footer>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <form class="modal" id="studentForm">
+      <div class="modal-head"><div><p class="eyebrow">FORMULIR AKADEMIK</p><h2 id="modalTitle">Tambah Mahasiswa</h2></div><button type="button" class="close-btn" id="closeBtn">×</button></div>
+      <label>Nama lengkap<input id="nameInput" required maxlength="60" placeholder="Contoh: Alya Putri"></label>
+      <label>NPM<input id="npmInput" required maxlength="20" placeholder="Contoh: 23110001"></label>
+      <label>Program studi<input id="prodiInput" required maxlength="50" placeholder="Contoh: Informatika"></label>
+      <label>Tahun angkatan<input id="yearInput" required type="number" min="2000" max="2100" placeholder="Contoh: 2023"></label>
+      <div class="modal-actions"><button type="button" class="secondary-btn" id="cancelBtn">Batal</button><button class="primary-btn" type="submit">Simpan Data</button></div>
+    </form>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
